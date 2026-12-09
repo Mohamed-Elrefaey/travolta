@@ -77,6 +77,8 @@ class _RegisterPageState extends State<RegisterPage> {
 
                 Row(
                   children: [
+                    SizedBox(width: 12),
+
                     SizedBox(
                       height: 12,
                       width: 12,
@@ -92,9 +94,11 @@ class _RegisterPageState extends State<RegisterPage> {
                           borderRadius: BorderRadius.circular(3),
                         ),
                         visualDensity: VisualDensity.compact,
+                        checkColor: Colors.white,
+                        activeColor: Color(0xffFF3951),
                       ),
                     ),
-                    SizedBox(width: 5),
+                    SizedBox(width: 10),
 
                     Expanded(
                       child: Text.rich(

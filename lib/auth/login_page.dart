@@ -63,6 +63,7 @@ class _LoginPageState extends State<LoginPage> {
 
                 Row(
                   children: [
+                    SizedBox(width: 12),
                     SizedBox(
                       height: 12,
                       width: 12,
@@ -78,9 +79,11 @@ class _LoginPageState extends State<LoginPage> {
                           borderRadius: BorderRadius.circular(3),
                         ),
                         visualDensity: VisualDensity.compact,
+                        checkColor: Colors.white,
+                        activeColor: Color(0xffFF3951),
                       ),
                     ),
-                    SizedBox(width: 5),
+                    SizedBox(width: 10),
                     Text(
                       'Remember me',
                       style: TextStyle(
