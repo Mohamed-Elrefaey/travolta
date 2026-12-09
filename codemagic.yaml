@@ -12,5 +12,11 @@ workflows:
         script: flutter pub get
       - name: Build iOS without signing
         script: flutter build ios --release --no-codesign
+      - name: Create Payload folder
+        script: mkdir Payload
+      - name: Copy app into Payload
+        script: cp -R build/ios/iphoneos/Runner.app Payload/
+      - name: Zip to IPA
+        script: zip -qr travolta.ipa Payload
     artifacts:
-      - build/ios/iphoneos/Runner.app
+      - travolta.ipa
