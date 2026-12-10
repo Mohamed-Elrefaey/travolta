@@ -108,56 +108,53 @@ class _LoginPageState extends State<LoginPage> {
           ),
         ),
       ),
-      bottomNavigationBar: SafeArea(
-        child: Padding(
-          padding: EdgeInsets.symmetric(horizontal: 20.0),
-          child: Column(
-            mainAxisSize: .min,
-            children: [
-              CustomButton(
-                onTap: () {
-                  Navigator.of(
-                    context,
-                  ).push(MaterialPageRoute(builder: (context) => HomePage()));
-                },
-              ),
-              SizedBox(height: 16),
+      bottomNavigationBar: Padding(
+        padding: EdgeInsets.symmetric(horizontal: 20.0),
+        child: Column(
+          mainAxisSize: .min,
+          children: [
+            CustomButton(
+              onTap: () {
+                Navigator.of(context)
+                    .push(MaterialPageRoute(builder: (context) => HomePage()));
+              },
+            ),
+            SizedBox(height: 16),
 
-              Text.rich(
-                TextSpan(
-                  children: [
-                    TextSpan(
-                      text: "New member? ",
-                      style: TextStyle(
-                        color: Color(0xff000000),
-                        fontSize: 13,
-                        fontWeight: .w400,
-                      ),
+            Text.rich(
+              TextSpan(
+                children: [
+                  TextSpan(
+                    text: "New member? ",
+                    style: TextStyle(
+                      color: Color(0xff000000),
+                      fontSize: 13,
+                      fontWeight: .w400,
                     ),
+                  ),
 
-                    TextSpan(
-                      text: "Register now",
-                      style: TextStyle(
-                        fontSize: 13,
-                        color: Color(0xffFF3951),
-                        fontWeight: FontWeight.w500,
-                      ),
-                      recognizer: TapGestureRecognizer()
-                        ..onTap = () {
-                          Navigator.of(context).push(
-                            MaterialPageRoute(
-                              builder: (context) => RegisterPage(),
-                            ),
-                          );
-                        },
+                  TextSpan(
+                    text: "Register now",
+                    style: TextStyle(
+                      fontSize: 13,
+                      color: Color(0xffFF3951),
+                      fontWeight: FontWeight.w500,
                     ),
-                  ],
-                ),
+                    recognizer: TapGestureRecognizer()
+                      ..onTap = () {
+                        Navigator.of(context).push(
+                          MaterialPageRoute(
+                            builder: (context) => RegisterPage(),
+                          ),
+                        );
+                      },
+                  ),
+                ],
               ),
+            ),
 
-              SizedBox(height: 38),
-            ],
-          ),
+            SizedBox(height: 38),
+          ],
         ),
       ),
     );

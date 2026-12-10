@@ -147,52 +147,49 @@ class _RegisterPageState extends State<RegisterPage> {
           ),
         ),
       ),
-      bottomNavigationBar: SafeArea(
-        child: Padding(
-          padding: EdgeInsets.symmetric(horizontal: 20.0),
-          child: Column(
-            mainAxisSize: .min,
-            children: [
-              CustomButton(
-                onTap: () {
-                  Navigator.of(
-                    context,
-                  ).push(MaterialPageRoute(builder: (context) => HomePage()));
-                },
-              ),
-              SizedBox(height: 16),
+      bottomNavigationBar: Padding(
+        padding: EdgeInsets.symmetric(horizontal: 20.0),
+        child: Column(
+          mainAxisSize: .min,
+          children: [
+            CustomButton(
+              onTap: () {
+                Navigator.of(context)
+                    .push(MaterialPageRoute(builder: (context) => HomePage()));
+              },
+            ),
+            SizedBox(height: 16),
 
-              Text.rich(
-                TextSpan(
-                  children: [
-                    TextSpan(
-                      text: "Already a member? ",
-                      style: TextStyle(
-                        color: Color(0xff000000),
-                        fontSize: 13,
-                        fontWeight: .w500,
-                      ),
+            Text.rich(
+              TextSpan(
+                children: [
+                  TextSpan(
+                    text: "Already a member? ",
+                    style: TextStyle(
+                      color: Color(0xff000000),
+                      fontSize: 13,
+                      fontWeight: .w500,
                     ),
+                  ),
 
-                    TextSpan(
-                      text: "log in",
-                      style: TextStyle(
-                        fontSize: 13,
-                        color: Color(0xffFF3951),
-                        fontWeight: .w500,
-                      ),
-                      recognizer: TapGestureRecognizer()
-                        ..onTap = () {
-                          Navigator.of(context).pop();
-                        },
+                  TextSpan(
+                    text: "log in",
+                    style: TextStyle(
+                      fontSize: 13,
+                      color: Color(0xffFF3951),
+                      fontWeight: .w500,
                     ),
-                  ],
-                ),
+                    recognizer: TapGestureRecognizer()
+                      ..onTap = () {
+                        Navigator.of(context).pop();
+                      },
+                  ),
+                ],
               ),
+            ),
 
-              SizedBox(height: 38),
-            ],
-          ),
+            SizedBox(height: 38),
+          ],
         ),
       ),
     );
