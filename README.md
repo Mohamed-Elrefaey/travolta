@@ -4,6 +4,8 @@
 
 [Download the demo APK](https://travolta-demo.surge.sh/). It is a debug-signed sideload build, not a store release.
 
+[Watch the 25-second demo](https://travolta-demo.surge.sh/travello-demo.mp4). Silent screen recording of the app.
+
 A travel app UI built in Flutter as part of the NTI Flutter course. It follows the flow of a typical booking app: splash screen, sign in, sign up, then a home feed with destinations and experiences.
 
 This is a front-end prototype. Cities, prices and ratings are hardcoded in the home screen, and there is no backend, database or authentication behind the forms.
